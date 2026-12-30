@@ -1,0 +1,11 @@
+{
+  "description": "Blank template only; do not train on placeholders or inferred labels.",
+  "excerpt_id": "", "story_id": "", "author_id": "", "reviewer_id": "", "split": "",
+  "genre": "", "audience": "", "scope": "", "rights_record": "", "excerpt": "",
+  "ratings": {
+    "reason_to_read": null, "conflict_and_stakes": null, "distinct_characters": null,
+    "relationships": null, "curiosity": null, "emotional_involvement": null,
+    "distinct_setting": null, "progression": null, "choices_consequences": null, "tension": null
+  },
+  "notes": "For each rating, keep an evidence location, explanation, suggestion and reviewer confidence in the private annotation system. Null means insufficient evidence."
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Three original synthetic excerpts for checking report workflow only. They are not human-labeled ground truth or a representative evaluation set.",
+  "examples": [
+    {"id":"pilot-001","author":"synthetic-01","context":"Fantasy serial opening","text":"Every evening, Nira counted the lights on the mountain. There had always been twelve. Tonight there were eleven, and the missing light belonged to her father's watchtower. The council told her the fog was to blame. Then a messenger arrived carrying her father's coat, its pockets full of sea salt. Nira had never seen the sea. By morning, she had to decide whether to join the search party or stay and protect the map her father had hidden beneath the hearth."},
+    {"id":"pilot-002","author":"synthetic-02","context":"Family drama, opening episode","text":"The bakery smelled of burnt sugar when Dev arrived. His sister had already sold the oven to pay their father's debt. She said it was temporary. He asked why the buyer's truck was parked outside. Neither of them mentioned the envelope under the counter, addressed to the bank, or the promise their mother had made before she left."},
+    {"id":"pilot-003","author":"synthetic-03","context":"Gentle fantasy, mid-story scene","text":"The orchard was quiet after the storm. Lila tied a broken branch to its stake while her grandfather counted the fallen fruit. They worked without speaking until he held out a pear, bruised but still good. She took it. Tomorrow they would ask the neighbors for help with the fence, but for now there was enough light to finish this one tree."}
+  ]
+}

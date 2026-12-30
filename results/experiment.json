@@ -1,0 +1,139 @@
+{
+  "work_count": 5,
+  "sampled_pdf_pages": 26,
+  "samples_per_work": {
+    "lotr": [
+      50,
+      95,
+      165,
+      250,
+      390
+    ],
+    "harry_potter": [
+      15,
+      70,
+      130,
+      200,
+      270
+    ],
+    "game_of_thrones": [
+      7,
+      115,
+      215,
+      410,
+      705
+    ],
+    "narnia": [
+      4,
+      20,
+      40,
+      60,
+      76
+    ],
+    "sherlock": [
+      520,
+      540,
+      560,
+      580,
+      600,
+      620
+    ]
+  },
+  "model": "standard-scaled ridge regression; leave-one-work-out; final fit on all five (not exported)",
+  "labels": "Prior assistant-proposed provisional work scores; no independent review or reader data",
+  "overall_model_mae": 0.747,
+  "overall_baseline_mae": 0.48,
+  "per_parameter": [
+    {
+      "parameter": "reason_to_read",
+      "model_mae": 0.0,
+      "mean_baseline_mae": 0.0,
+      "label_range": [
+        9,
+        9
+      ]
+    },
+    {
+      "parameter": "conflict_and_stakes",
+      "model_mae": 0.846,
+      "mean_baseline_mae": 0.6,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "distinct_characters",
+      "model_mae": 0.35,
+      "mean_baseline_mae": 0.4,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "relationships",
+      "model_mae": 0.933,
+      "mean_baseline_mae": 0.6,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "curiosity",
+      "model_mae": 0.35,
+      "mean_baseline_mae": 0.4,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "emotional_involvement",
+      "model_mae": 0.933,
+      "mean_baseline_mae": 0.6,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "distinct_setting",
+      "model_mae": 1.122,
+      "mean_baseline_mae": 0.4,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "progression",
+      "model_mae": 1.044,
+      "mean_baseline_mae": 0.6,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "choices_consequences",
+      "model_mae": 1.044,
+      "mean_baseline_mae": 0.6,
+      "label_range": [
+        8,
+        9
+      ]
+    },
+    {
+      "parameter": "tension",
+      "model_mae": 0.846,
+      "mean_baseline_mae": 0.6,
+      "label_range": [
+        8,
+        9
+      ]
+    }
+  ],
+  "release_status": "NOT READY: five works, nearly constant subjective labels, no reader outcomes; do not use to score writers or predict retention."
+}

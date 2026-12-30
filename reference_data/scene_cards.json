@@ -1,0 +1,331 @@
+{
+  "version": "1.0",
+  "sampling": "Five selected PDF pages per work; AI-drafted, not independently reviewed or representative.",
+  "cards": [
+    {
+      "id": "lotr-50",
+      "work": "The Fellowship of the Ring",
+      "pdf_page": 50,
+      "tags": [
+        "reason_to_read",
+        "distinct_setting"
+      ],
+      "observation": "A community prepares for Bilbo’s party while his private preparations create an unanswered question.",
+      "editorial_lesson": "Pair a public event with a character’s private plan.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "lotr-85",
+      "work": "The Fellowship of the Ring",
+      "pdf_page": 85,
+      "tags": [
+        "conflict_and_stakes",
+        "choices_consequences"
+      ],
+      "observation": "Frodo wants the Ring destroyed but fears the quest; Gandalf refuses to take it.",
+      "editorial_lesson": "Use incompatible wishes and concrete risks to expose a choice.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "lotr-140",
+      "work": "The Fellowship of the Ring",
+      "pdf_page": 140,
+      "tags": [
+        "tension",
+        "distinct_setting"
+      ],
+      "observation": "The travelers grow sleepy in the forest despite Frodo’s urge to keep moving.",
+      "editorial_lesson": "Tie an environmental detail to an obstacle.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "lotr-225",
+      "work": "The Fellowship of the Ring",
+      "pdf_page": 225,
+      "tags": [
+        "curiosity",
+        "tension"
+      ],
+      "observation": "The group approaches a bridge expecting danger; an unexplained find briefly changes their assessment.",
+      "editorial_lesson": "Use uncertain evidence to complicate a near-term decision.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "lotr-330",
+      "work": "The Fellowship of the Ring",
+      "pdf_page": 330,
+      "tags": [
+        "curiosity",
+        "relationships"
+      ],
+      "observation": "The group interprets a door’s inscription but lacks the word needed to proceed.",
+      "editorial_lesson": "A concrete obstacle can create a question and reveal group dynamics.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "hp-15",
+      "work": "Harry Potter and the Sorcerer’s Stone",
+      "pdf_page": 15,
+      "tags": [
+        "reason_to_read",
+        "curiosity"
+      ],
+      "observation": "Unusual public behavior unsettles a character attached to ordinary life.",
+      "editorial_lesson": "Introduce a disruption through a character’s expectations.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "hp-50",
+      "work": "Harry Potter and the Sorcerer’s Stone",
+      "pdf_page": 50,
+      "tags": [
+        "reason_to_read",
+        "tension"
+      ],
+      "observation": "A violent interruption at a doorway gives way to a visitor whose casual manner shifts the mood.",
+      "editorial_lesson": "An arrival can change an immediate situation and tone.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "hp-100",
+      "work": "Harry Potter and the Sorcerer’s Stone",
+      "pdf_page": 100,
+      "tags": [
+        "distinct_characters",
+        "relationships"
+      ],
+      "observation": "A confident new student discusses her preparation; Harry and Ron react to her knowledge.",
+      "editorial_lesson": "Show character contrasts through a shared interaction.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "hp-170",
+      "work": "Harry Potter and the Sorcerer’s Stone",
+      "pdf_page": 170,
+      "tags": [
+        "tension",
+        "progression"
+      ],
+      "observation": "Harry waits for a goal in a game; near-misses and an opponent create a sudden race.",
+      "editorial_lesson": "Give a scene a concrete objective and changing obstacles.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "hp-250",
+      "work": "Harry Potter and the Sorcerer’s Stone",
+      "pdf_page": 250,
+      "tags": [
+        "progression",
+        "relationships"
+      ],
+      "observation": "Three friends resolve one obstacle together, then encounter a room demanding a different skill.",
+      "editorial_lesson": "A resolved obstacle can open a fresh problem while showing teamwork.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "got-15",
+      "work": "A Game of Thrones",
+      "pdf_page": 15,
+      "tags": [
+        "tension",
+        "curiosity"
+      ],
+      "observation": "Will seeks proof after violence, then faces a threat he believed was over.",
+      "editorial_lesson": "Interrupt a character’s immediate plan with a reversal.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "got-50",
+      "work": "A Game of Thrones",
+      "pdf_page": 50,
+      "tags": [
+        "distinct_characters",
+        "relationships"
+      ],
+      "observation": "Jon’s impressions of a royal visit mix family relationships, status and personal judgments.",
+      "editorial_lesson": "Filter introductions through a viewpoint character’s expectations.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "got-250",
+      "work": "A Game of Thrones",
+      "pdf_page": 250,
+      "tags": [
+        "distinct_characters",
+        "emotional_involvement"
+      ],
+      "observation": "Sam’s account contrasts his interests with his father’s demands and describes the pressure placed on him.",
+      "editorial_lesson": "Conflict between personal desires and family expectations can reveal vulnerability.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "got-450",
+      "work": "A Game of Thrones",
+      "pdf_page": 450,
+      "tags": [
+        "distinct_setting",
+        "tension"
+      ],
+      "observation": "A public ritual combines unfamiliar customs with the uncertainty felt by its participants.",
+      "editorial_lesson": "Connect world details to what a character fears or hopes for.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "got-700",
+      "work": "A Game of Thrones",
+      "pdf_page": 700,
+      "tags": [
+        "relationships",
+        "choices_consequences"
+      ],
+      "observation": "After his father forbids a relationship, Tyrion privately considers taking his companion to court.",
+      "editorial_lesson": "Set a personal wish against an explicit restriction.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "narnia-8",
+      "work": "The Lion, the Witch and the Wardrobe",
+      "pdf_page": 8,
+      "tags": [
+        "distinct_setting",
+        "curiosity"
+      ],
+      "observation": "Tumnus’s stories create wonder before an abrupt change in his behavior makes Lucy uneasy.",
+      "editorial_lesson": "A shift from comfort to uncertainty can change an interaction.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "narnia-25",
+      "work": "The Lion, the Witch and the Wardrobe",
+      "pdf_page": 25,
+      "tags": [
+        "relationships",
+        "choices_consequences"
+      ],
+      "observation": "The siblings discuss practical choices before Edmund accidentally reveals an earlier lie.",
+      "editorial_lesson": "Let dialogue expose a contradiction affecting trust.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "narnia-40",
+      "work": "The Lion, the Witch and the Wardrobe",
+      "pdf_page": 40,
+      "tags": [
+        "distinct_characters",
+        "emotional_involvement"
+      ],
+      "observation": "Edmund leaves the group, driven by rewards and resentment while rationalizing what he knows about the Witch.",
+      "editorial_lesson": "Show how a character explains a risky choice to themselves.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "narnia-58",
+      "work": "The Lion, the Witch and the Wardrobe",
+      "pdf_page": 58,
+      "tags": [
+        "tension",
+        "conflict_and_stakes"
+      ],
+      "observation": "The Witch and her ally discuss what to do with Edmund as new information changes their options.",
+      "editorial_lesson": "Make competing immediate choices explicit when danger is close.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "narnia-75",
+      "work": "The Lion, the Witch and the Wardrobe",
+      "pdf_page": 75,
+      "tags": [
+        "relationships",
+        "distinct_setting"
+      ],
+      "observation": "Aslan organizes different creatures for a shared objective; a comic reaction distinguishes one participant.",
+      "editorial_lesson": "A group task can show world details and personality together.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "holmes-522",
+      "work": "The Hound of the Baskervilles",
+      "pdf_page": 522,
+      "tags": [
+        "reason_to_read",
+        "curiosity"
+      ],
+      "observation": "Holmes asks Watson to infer details about a visitor from an object.",
+      "editorial_lesson": "Give readers a concrete clue and let characters form inferences.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "holmes-540",
+      "work": "The Hound of the Baskervilles",
+      "pdf_page": 540,
+      "tags": [
+        "curiosity",
+        "progression"
+      ],
+      "observation": "Holmes asks why a man waited in a particular place and reconstructs possible behavior from limited clues.",
+      "editorial_lesson": "Turn a puzzling detail into a clear question that guides investigation.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "holmes-570",
+      "work": "The Hound of the Baskervilles",
+      "pdf_page": 570,
+      "tags": [
+        "relationships",
+        "distinct_characters"
+      ],
+      "observation": "A conversation about life on the moor contrasts an assurance with Watson’s impression that it lacks conviction.",
+      "editorial_lesson": "Contrast spoken words with a viewpoint character’s interpretation.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "holmes-600",
+      "work": "The Hound of the Baskervilles",
+      "pdf_page": 600,
+      "tags": [
+        "curiosity",
+        "choices_consequences"
+      ],
+      "observation": "Watson conceals his interest because he believes the speaker will otherwise become less forthcoming.",
+      "editorial_lesson": "Give each side of a conversation a tactical goal.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    },
+    {
+      "id": "holmes-620",
+      "work": "The Hound of the Baskervilles",
+      "pdf_page": 620,
+      "tags": [
+        "tension",
+        "relationships"
+      ],
+      "observation": "Watson approaches an operation without knowing Holmes’s plan, while circumstances constrain conversation.",
+      "editorial_lesson": "Limited information and a near-term action can create anticipation.",
+      "caution": "One sampled page; this technique is optional and its effectiveness is unvalidated.",
+      "annotation_status": "AI drafted; not independently reviewed"
+    }
+  ]
+}
